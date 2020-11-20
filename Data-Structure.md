@@ -56,6 +56,10 @@ _benchmarks.date_ - which date this dependency is valid from, allows for histori
         energy_sources: [STRING] (biofuel, electricity...)
     }
     max_weight: NUMBER (kg)
+    start_lat: LATITUDE
+    start_lon: LONGITUDE
+    end_lat: LATITUDE 
+    end_lon: LONGITUDE
 }
 ```
 
