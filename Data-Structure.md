@@ -66,8 +66,8 @@ _type_description_ - description of what type of product. Is this a refinement o
 _impact.co2_ - kg of co2 emission when this specific part of the chain was processed  
 _impact.measurement_error_ - percentage of how accurate the co2 data is  
 _impact.distance_travelled_ - kilometers travelled using this transport option  
-_impact.energy_sources_ - array or different energy sources that were used for this transport
-_start_lat_ - lat coordinate for where the transport begins
-_start_lon_ - lon coordinate for where the transport begins
-_end_lat_ - lat coordinate for where the transport ends
-_end_lon_ - lon coordinate for where the transport ends
+_impact.energy_sources_ - array or different energy sources that were used for this transport  
+_start_lat_ - lat coordinate for where the transport begins  
+_start_lon_ - lon coordinate for where the transport begins  
+_end_lat_ - lat coordinate for where the transport ends    
+_end_lon_ - lon coordinate for where the transport ends  
