@@ -11,6 +11,7 @@ The idea is to have the system behave like a tree where we have nodes and paths
 { 
     _id: ObjectID
     type: product
+    tags: [STRING]
     type_description: STRING
     impact: { 
         co2: FLOAT
@@ -30,6 +31,7 @@ The idea is to have the system behave like a tree where we have nodes and paths
 #### Keys and Values
 __id_ - Globally unique ID for MongoDB  
 _type_ - product or transport  
+_tags_ - tags are strings that explain what kind of product it is.
 _type_description_ - description of what type of product. Is this a refinement of oil? Is it an assembly of a bed?  
 _impact.co2_ - kg of co2 emission when this specific part of the chain was processed  
 _impact.measurement_error_ - percentage of how accurate the co2 data is  
