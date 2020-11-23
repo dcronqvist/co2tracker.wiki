@@ -57,7 +57,7 @@ _benchmarks.date_ - which date this dependency is valid from, allows for histori
         distance_travelled: FLOAT (in km)
         energy_sources: [STRING] (biofuel, electricity...)
     }
-    max_weight: NUMBER (kg)
+    actual_weight: NUMBER (kg)
     start_lat: LATITUDE
     start_lon: LONGITUDE
     end_lat: LATITUDE 
