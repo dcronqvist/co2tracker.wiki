@@ -1,6 +1,6 @@
 # Products
 The following page has documentation for all available product endpoints. Quick navigation right here below:
-* 
+* [Create Product](https://github.com/dcronqvist/co2tracker/wiki/Endpoints-for-Products#create-product---http-post)
 
 
 # Create Product - HTTP POST
