@@ -1,6 +1,11 @@
 # Get ALL Benchmarks for Product - HTTP POST
 Endpoint: **[https://co2.dcronqvist.se/benchmarks/get/all](https://co2.dcronqvist.se/benchmarks/get/all)**
 
+Example cURL POST:
+```shell
+$ curl -d '{"product": "accumulator"}' -H "Content-Type: application/json" -X POST https://co2.dcronqvist.se/benchmarks/get/all
+```
+
 ## Expected payload format (EPF)
 The following rules are applied to all keys in the payload using the EPF as a sample:
 1. Keys with arrays of specified types specify which types that are allowed for that specific key.
