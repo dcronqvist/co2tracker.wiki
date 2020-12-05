@@ -1,4 +1,4 @@
-# Create Product - HTTP POST
+# HTTP POST
 Endpoint: **[https://co2.dcronqvist.se/products/create](https://co2.dcronqvist.se/products/create)**
 
 ## Expected payload format (EPF)
