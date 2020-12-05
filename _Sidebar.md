@@ -1,0 +1,1 @@
+* [Create Products](https://github.com/dcronqvist/co2tracker/wiki/Endpoints---Products#create-product---http-post)
