@@ -1,6 +1,11 @@
 # Search Product by Tags - HTTP POST
 Endpoint: **[https://co2.dcronqvist.se/products/search/tags](https://co2.dcronqvist.se/products/search/tags)**
 
+Example cURL POST:
+```shell
+$ curl -X POST -d '{ "tags": ["iron", "green"] }' -H "Content-Type: application/json" https://co2.dcronqvist.se/products/search/tags
+```
+
 ## Expected payload format (EPF)
 The following rules are applied to all keys in the payload using the EPF as a sample:
 1. Keys with arrays of specified types specify which types that are allowed for that specific key.
