@@ -3,7 +3,7 @@ Endpoint: **[https://co2.dcronqvist.se/products/search/id](https://co2.dcronqvis
 
 Example cURL POST:
 ```shell
-$ curl -d '{"product": "accumulator"}' -H "Content-Type: application/json" -X POST https://co2.dcronqvist.se/benchmarks/get/all
+$ curl -X POST -d '{ "_id": ["accumulator", "steel-axe"] }' -H "Content-Type: application/json" https://co2.dcronqvist.se/products/search/id
 ```
 
 ## Expected payload format (EPF)
