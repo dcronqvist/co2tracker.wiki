@@ -1,4 +1,4 @@
-# Get all Benchmarks for Product - HTTP POST
+# Get ALL Benchmarks for Product - HTTP POST
 Endpoint: **[https://co2.dcronqvist.se/benchmarks/get/all](https://co2.dcronqvist.se/benchmarks/get/all)**
 
 ## Expected payload format (EPF)
