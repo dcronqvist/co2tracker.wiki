@@ -1,3 +1,8 @@
+# Products
+The following page has documentation for all available product endpoints. Quick navigation right here below:
+* 
+
+
 # Create Product - HTTP POST
 Endpoint: **[https://co2.dcronqvist.se/products/create](https://co2.dcronqvist.se/products/create)**
 
@@ -70,3 +75,5 @@ If you receive a `405 METHOD NOT ALLOWED`, you are trying to access this POST en
     "status_code": 405
 }
 ```
+# Search Product by Tags - HTTP POST
+Endpoint: **[https://co2.dcronqvist.se/products/search/tags](https://co2.dcronqvist.se/products/search/tags)**
