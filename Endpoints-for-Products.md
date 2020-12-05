@@ -1,9 +1,7 @@
-# Products
-
-## Create Product - HTTP POST
+# Create Product - HTTP POST
 Endpoint: **[https://co2.dcronqvist.se/products/create](https://co2.dcronqvist.se/products/create)**
 
-### Expected payload format (EPF)
+## Expected payload format (EPF)
 The following rules are applied to all keys in the payload using the EPF as a sample:
 1. Keys with arrays of specified types specify which types that are allowed for that specific key.
 2. Keys with specific values only allow that specific value in the payload.
@@ -27,9 +25,9 @@ The following rules are applied to all keys in the payload using the EPF as a sa
     }
 }
 ```
-### Responses
+## Responses
 
-#### Success
+### 200 OK
 On successfully creating a new product, you will be met with the exact same object as you requested, together with a `200 OK`.
 ```python
 {
@@ -52,5 +50,23 @@ On successfully creating a new product, you will be met with the exact same obje
     },
     "status_code": 200,
     "status": "200 OK"
+}
+```
+### 400 Bad Request
+If you receive a `400 BAD REQUEST`, you either have missed a key or have specified a disallowed type for a specific key.
+```python
+{
+    "response": "ERROR: Missing key '_id'",
+    "status_code": 400,
+    "status": "400 BAD REQUEST"
+}
+```
+### 405 Method Not Allowed
+If you receive a `405 METHOD NOT ALLOWED`, you are trying to access this POST endpoint by using some other HTTP method than POST.
+```python
+{
+    "response": null, 
+    "status": "405 METHOD NOT ALLOWED", 
+    "status_code": 405
 }
 ```
