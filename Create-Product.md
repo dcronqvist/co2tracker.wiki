@@ -1,6 +1,11 @@
 # Create Product - HTTP POST
 Endpoint: **[https://co2.dcronqvist.se/products/create](https://co2.dcronqvist.se/products/create)**
 
+Example cURL POST:
+```shell
+$ curl -X POST -d '{ "_id": "IKEA-BILLY", "weight": 25, "type": "product", "tags": ["Furniture"], "type_description": "Assembly", "prod_name": "IKEA Billy Shelf", "benchmark": { "self_impact": { "co2": 5.1, "measurement_error": 0.05, "energy_sources": ["Solar", "Nuclear", "Wind"] }, "date": "2020-12-01-00:05:32", "sub_products": [] } }' -H "Content-Type: application/json" https://co2.dcronqvist.se/products/create
+```
+
 ## Expected payload format (EPF)
 The following rules are applied to all keys in the payload using the EPF as a sample:
 1. Keys with arrays of specified types specify which types that are allowed for that specific key.
