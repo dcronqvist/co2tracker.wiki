@@ -8,3 +8,4 @@
 ### Benchmarks
 * **[Get ALL Benchmarks for Product](https://github.com/dcronqvist/co2tracker/wiki/Get-all-Benchmarks-for-Product)**
 * **[Get LATEST Benchmark for Product](https://github.com/dcronqvist/co2tracker/wiki/Get-LATEST-Benchmark-for-Product)**
+* **[Get DATED Benchmarks for Product](https://github.com/dcronqvist/co2tracker/wiki/Get-DATED-Benchmarks-for-Product)**
