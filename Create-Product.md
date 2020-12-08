@@ -18,7 +18,8 @@ The following rules are applied to all keys in the payload using the EPF as a sa
     "tags": ["list"], # e.g. ["furniture", "shelf", "wood"]
     "type_description": ["str"], # "Assembly"
     "prod_name": ["str"], # e.g. "Billy Shelf"
-    "weight": ["float", "int"], # e.g. 12.81
+    "kg_per_unit": ["float", "int"], # e.g. 12.81
+    "unit": ["str"], # e.g. kg, piece, litre     
     "benchmark": {
         "self_impact": {
             "co2": ["float", "int"], # e.g. 292.62
@@ -50,7 +51,8 @@ On successfully creating a new product, you will be met with the exact same obje
         "tags": ["list"], # e.g. ["furniture", "shelf", "wood"]
         "type_description": ["str"], # "Assembly"
         "prod_name": ["str"], # e.g. "Billy Shelf"
-        "weight": ["float", "int"], # e.g. 12.81
+        "kg_per_unit": ["float", "int"], # e.g. 12.81
+        "unit": ["str"], # e.g. kg, piece, litre.
         "benchmark": {
             "self_impact": {
                 "co2": ["float", "int"], # e.g. 292.62
