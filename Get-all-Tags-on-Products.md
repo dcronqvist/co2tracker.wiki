@@ -1,7 +1,7 @@
 # Get all Tags on Products - HTTP GET
 Endpoint: **[https://co2.dcronqvist.se/products/tags/all](https://co2.dcronqvist.se/products/tags/all)**
 
-Example cURL POST:
+Example cURL GET:
 ```shell
 $ curl 127.0.0.1:5000/products/tags/all
 ```
