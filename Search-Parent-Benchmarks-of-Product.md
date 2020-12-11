@@ -1,4 +1,4 @@
-# Get Parents of Benchmark for Product - HTTP POST
+# Search Parent Benchmarks of Product - HTTP POST
 Endpoint: **[https://co2.dcronqvist.se/benchmarks/get/parents](https://co2.dcronqvist.se/benchmarks/get/parents)**
 
 Example cURL POST:
