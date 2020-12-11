@@ -16,7 +16,7 @@ The payload should contain the field `_id` which is an array of strings.
 
 ```python
 {
-    "_id": ["list"],
+    "_id": ["list:str"],
 }
 ```
 ## Responses
