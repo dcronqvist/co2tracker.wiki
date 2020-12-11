@@ -16,7 +16,7 @@ The payload should contain the field `tags` which is an array of strings.
 
 ```python
 {
-    "tags": ["list"],
+    "tags": ["list:str"],
 }
 ```
 ## Responses
