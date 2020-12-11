@@ -5,6 +5,7 @@
 * **[Create Product](https://github.com/dcronqvist/co2tracker/wiki/Create-Product)**
 * **[Search Product by ID](https://github.com/dcronqvist/co2tracker/wiki/Search-Product-by-ID)**
 * **[Search Product by Tags](https://github.com/dcronqvist/co2tracker/wiki/Search-Product-by-Tags)**
+* **[Get all tags used on Products](https://github.com/dcronqvist/co2tracker/wiki/Get-all-Tags-on-Products)**
 ### Benchmarks
 * **[Search all Benchmarks for Product](https://github.com/dcronqvist/co2tracker/wiki/Search-all-Benchmarks-for-Product)**
 * **[Search latest Benchmark for Product](https://github.com/dcronqvist/co2tracker/wiki/Search-latest-Benchmark-for-Product)**
