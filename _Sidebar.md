@@ -10,7 +10,6 @@
 * **[Search latest Benchmark for Product](https://github.com/dcronqvist/co2tracker/wiki/Search-latest-Benchmark-for-Product)**
 * **[Search Benchmarks for Product by date](https://github.com/dcronqvist/co2tracker/wiki/Search-Benchmarks-for-Product-by-date)**
 * **[Search Parent Benchmarks of Product](https://github.com/dcronqvist/co2tracker/wiki/Search-Parent-Benchmarks-of-Product)**
-* **[Get Parents of Benchmark for Product](https://github.com/dcronqvist/co2tracker/wiki/Get-Parents-of-Benchmark-for-Product)**
 ### Transports
 * **[Create Transport](https://github.com/dcronqvist/co2tracker/wiki/Create-Transport)**
 * **[Search Transport by ID](https://github.com/dcronqvist/co2tracker/wiki/Search-Transport-by-ID)**
