@@ -1,4 +1,4 @@
-# Get LATEST Benchmark for Product - HTTP POST
+# Search latest Benchmark for Product - HTTP POST
 Endpoint: **[https://co2.dcronqvist.se/benchmarks/get/latest](https://co2.dcronqvist.se/benchmarks/get/latest)**
 
 Example cURL POST:
