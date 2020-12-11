@@ -1,4 +1,4 @@
-# Get DATED Benchmarks for Product - HTTP POST
+# Search Benchmarks for Product by date - HTTP POST
 Endpoint: **[https://co2.dcronqvist.se/benchmarks/get/date](https://co2.dcronqvist.se/benchmarks/get/date)**
 
 Example cURL POST:
