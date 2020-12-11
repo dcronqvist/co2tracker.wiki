@@ -13,30 +13,28 @@ The following rules are applied to all keys in the payload using the EPF as a sa
 3. Keys that contain objects are recursively checked using rule 1 and 2.
 ```python
 {
-    "_id": ["str"], # e.g. "IKEA-BILLY-5"
-    "type": "product", # will always be product
-    "tags": ["list"], # e.g. ["furniture", "shelf", "wood"]
-    "type_description": ["str"], # "Assembly"
-    "prod_name": ["str"], # e.g. "Billy Shelf"
-    "kg_per_unit": ["float", "int"], # e.g. 12.81
-    "unit": ["str"], # e.g. kg, piece, litre     
-    "benchmark": {
+    '_id': ["str"],  # e.g. "IKEA-BILLY-5"
+    'type': "product",  # will always be product
+    'tags': ["list:str"],  # e.g. ["furniture", "shelf", "wood"]
+    'type_description': ["str"],  # "Assembly"
+    'prod_name': ["str"],  # e.g. "Billy Shelf"
+    'kg_per_unit': ["float", "int"],  # e.g. 12.81
+    'unit': ["str"],
+    'benchmark': {
         "self_impact": {
-            "co2": ["float", "int"], # e.g. 292.62
-            "measurement_error": ["float"], # e.g. 0.05 -> 5% error margin
-            "energy_sources": ["list"] # e.g. ["Solar", "Nuclear", "Wind"]
+            "co2": ["float", "int"],  # e.g. 292.62
+            "measurement_error": ["float"],  # e.g. 0.05 -> 5% error margin
+            "energy_sources": ["list:str"]  # e.g. ["Solar", "Nuclear", "Wind"]
         },
-        "date": ["str"], # e.g. "2020-11-30-22:50:51"
-        "sub_products": ["list"], # should be a list of objects with "product" and "transport" keys
+        "date": ["str"],  # e.g. "2020-11-30-22:50:51"
+        "sub_products": [
+            {
+                "product": ["str"],
+                "unit_amount": ["float", "int"],
+                "transport": ["int"]
+            }
+        ]
     }
-}
-```
-Important to note is that the field `sub_products` should contain an array of objects of the following format.
-```python
-{
-    "product": ["str"],
-    "unit_amount": ["float", "int"],
-    "transport": ["int", "str"] # <- this will eventually change to strictly being a string as soon as we have mock data for transports.
 }
 ```
 ## Responses
@@ -46,21 +44,27 @@ On successfully creating a new product, you will be met with the exact same obje
 ```python
 {
     "response": {
-        "_id": ["str"], # e.g. "IKEA-BILLY-5"
-        "type": "product", # will always be product
-        "tags": ["list"], # e.g. ["furniture", "shelf", "wood"]
-        "type_description": ["str"], # "Assembly"
-        "prod_name": ["str"], # e.g. "Billy Shelf"
-        "kg_per_unit": ["float", "int"], # e.g. 12.81
-        "unit": ["str"], # e.g. kg, piece, litre.
-        "benchmark": {
+        '_id': ["str"],  # e.g. "IKEA-BILLY-5"
+        'type': "product",  # will always be product
+        'tags': ["list:str"],  # e.g. ["furniture", "shelf", "wood"]
+        'type_description': ["str"],  # "Assembly"
+        'prod_name': ["str"],  # e.g. "Billy Shelf"
+        'kg_per_unit': ["float", "int"],  # e.g. 12.81
+        'unit': ["str"],
+        'benchmark': {
             "self_impact": {
-                "co2": ["float", "int"], # e.g. 292.62
-                "measurement_error": ["float"], # e.g. 0.05 -> 5% error margin
-                "energy_sources": ["list"] # e.g. ["Solar", "Nuclear", "Wind"]
+                "co2": ["float", "int"],  # e.g. 292.62
+                "measurement_error": ["float"],  # e.g. 0.05 -> 5% error margin
+                "energy_sources": ["list:str"]  # e.g. ["Solar", "Nuclear", "Wind"]
             },
-            "date": ["str"], # e.g. "2020-11-30-22:50:51"
-            "sub_products": ["list"], # should be a list of objects with "product" and "transport" keys
+            "date": ["str"],  # e.g. "2020-11-30-22:50:51"
+            "sub_products": [
+                {
+                    "product": ["str"],
+                    "unit_amount": ["float", "int"],
+                    "transport": ["int"]
+                }
+            ]
         }
     },
     "status_code": 200,
