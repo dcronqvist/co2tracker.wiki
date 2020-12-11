@@ -1,4 +1,4 @@
-# Create NEW Benchmark for Product - HTTP POST
+# Create Benchmark for Product - HTTP POST
 Endpoint: **[https://co2.dcronqvist.se/benchmarks/create](https://co2.dcronqvist.se/benchmarks/create)**
 
 Example cURL POST:
