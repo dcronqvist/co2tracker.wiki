@@ -1,4 +1,4 @@
-# Get ALL Benchmarks for Product - HTTP POST
+# Search all Benchmarks for Product - HTTP POST
 Endpoint: **[https://co2.dcronqvist.se/benchmarks/get/all](https://co2.dcronqvist.se/benchmarks/get/all)**
 
 Example cURL POST:
