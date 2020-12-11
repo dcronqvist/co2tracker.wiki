@@ -1,4 +1,4 @@
-# Create NEW Transport - HTTP POST
+# Create Transport - HTTP POST
 Endpoint: **[https://co2.dcronqvist.se/transports/create](https://co2.dcronqvist.se/transports/create)**
 
 Example cURL POST:
