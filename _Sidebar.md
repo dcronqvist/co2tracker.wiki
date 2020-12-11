@@ -8,6 +8,7 @@
 * **[Get all tags used on Products](https://github.com/dcronqvist/co2tracker/wiki/Get-all-Tags-on-Products)**
 * **[Get all Product ID's](https://github.com/dcronqvist/co2tracker/wiki/Get-all-Product-ID's)**
 * **[Regex Search Product ID's](https://github.com/dcronqvist/co2tracker/wiki/Regex-Search-Product-ID's)**
+* **[Regex Search Product names](https://github.com/dcronqvist/co2tracker/wiki/Regex-Search-Product-names)**
 ### Benchmarks
 * **[Search all Benchmarks for Product](https://github.com/dcronqvist/co2tracker/wiki/Search-all-Benchmarks-for-Product)**
 * **[Search latest Benchmark for Product](https://github.com/dcronqvist/co2tracker/wiki/Search-latest-Benchmark-for-Product)**
