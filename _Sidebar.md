@@ -11,3 +11,5 @@
 * **[Get DATED Benchmarks for Product](https://github.com/dcronqvist/co2tracker/wiki/Get-DATED-Benchmarks-for-Product)**
 * **[Get PARENTS Benchmarks for Product](https://github.com/dcronqvist/co2tracker/wiki/Get-PARENTS-Benchmarks-for-Product)**
 * **[Create NEW Benchmark for Product](https://github.com/dcronqvist/co2tracker/wiki/Create-NEW-Benchmark-for-Product)**
+### Transports
+* **[Create NEW Transport](https://github.com/dcronqvist/co2tracker/wiki/Create-NEW-Transport)**
